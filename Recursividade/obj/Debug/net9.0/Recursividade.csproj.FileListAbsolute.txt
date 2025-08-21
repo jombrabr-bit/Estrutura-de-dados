@@ -1,0 +1,14 @@
+C:\Users\444213\Desktop\Nova pasta\Recursividade\bin\Debug\net9.0\Recursividade.exe
+C:\Users\444213\Desktop\Nova pasta\Recursividade\bin\Debug\net9.0\Recursividade.deps.json
+C:\Users\444213\Desktop\Nova pasta\Recursividade\bin\Debug\net9.0\Recursividade.runtimeconfig.json
+C:\Users\444213\Desktop\Nova pasta\Recursividade\bin\Debug\net9.0\Recursividade.dll
+C:\Users\444213\Desktop\Nova pasta\Recursividade\bin\Debug\net9.0\Recursividade.pdb
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.AssemblyInfoInputs.cache
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.AssemblyInfo.cs
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.csproj.CoreCompileInputs.cache
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.dll
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\refint\Recursividade.dll
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.pdb
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\Recursividade.genruntimeconfig.cache
+C:\Users\444213\Desktop\Nova pasta\Recursividade\obj\Debug\net9.0\ref\Recursividade.dll
